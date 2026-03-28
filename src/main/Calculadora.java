@@ -1,4 +1,4 @@
-// Autor:  @Mendes-Rani   cd /d/repositores/SuperCalculadoraJava
+// Autor:  @Mendes-Rani   cd /d/repositores/SuperCalculadoraJava   cd /d/repositores/SuperCalculadoraJava
 // Descrição: Este programa é uma calculadora que realiza várias operações matemáticas em um número inteiro fornecido pelo usuário,
 // como resto da divisão, potência, raízes e valor absoluto.
 
